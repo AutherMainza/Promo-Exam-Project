@@ -1,0 +1,29 @@
+[
+    {
+        "book_id": "B001",
+        "title": "Introduction to Computer",
+        "author": "S.Mweemba",
+        "year_published": 2021,
+        "availability": "Available",
+        "borrower": null,
+        "date_borrowed": null
+    },
+    {
+        "book_id": "B002",
+        "title": "Civic Education",
+        "author": "Faith Mweemba",
+        "year_published": 2017,
+        "availability": "Available",
+        "borrower": null,
+        "date_borrowed": null
+    },
+    {
+        "book_id": "A001",
+        "title": "Communication Skills",
+        "author": "mainza",
+        "year_published": 2019,
+        "availability": "Available",
+        "borrower": null,
+        "date_borrowed": null
+    }
+]
